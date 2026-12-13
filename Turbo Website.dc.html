@@ -329,8 +329,14 @@ turboIDE<span style="display: inline-block; width: 0.44em; height: 0.86em; margi
       </div>
 
       <div style="margin-top: 18px; border: 1px solid #26406f; border-radius: 10px; background: #0d1b3b; padding: 18px 20px;">
+        <div style="font-size: 13.5px; color: #7f93bd; line-height: 1.6; margin-bottom: 12px;">On Ubuntu 24.04 and 26.04:</div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8ea0c8; margin-bottom: 12px;">$ sudo apt update</div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8ea0c8; margin-bottom: 12px;">$ sudo apt install build-essential cmake git libgpm-dev libmagic-dev libncurses-dev wl-clipboard xsel</div>
         <div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8ea0c8; margin-bottom: 12px;">$ git clone --recursive https://github.com/aestubbs/turboIDE.git</div>
-        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8ea0c8; margin-bottom: 12px;">$ cmake . -DCMAKE_BUILD_TYPE=Release &amp;&amp; cmake --build .</div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8ea0c8; margin-bottom: 12px;">$ cd turboIDE</div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8ea0c8; margin-bottom: 12px;">$ cmake . -DCMAKE_BUILD_TYPE=Release</div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8ea0c8; margin-bottom: 12px;">$ cmake --build . -- -j$(nproc)</div>
+        <div style="font-size: 13.5px; color: #7f93bd; line-height: 1.6; margin-bottom: 12px;"><span style="font-family: 'IBM Plex Mono', monospace; color: #b8c6e2;">wl-clipboard</span> is used in Wayland sessions and <span style="font-family: 'IBM Plex Mono', monospace; color: #b8c6e2;">xsel</span> in X11 sessions.</div>
         <div style="font-size: 13.5px; color: #7f93bd; line-height: 1.6;">Clone <span style="color: #b8c6e2;">--recursive</span> — the build depends on the submodules in <span style="font-family: 'IBM Plex Mono', monospace; color: #b8c6e2;">deps/</span> (Turbo Vision, nlohmann/json, Lua). For the newest per-commit builds, download the artifacts from a successful <a href="https://github.com/aestubbs/turboIDE/actions" target="_blank" rel="noopener" style="color: var(--accent, #f2a93b); text-decoration: none;">Actions</a> run.</div>
       </div>
     </section>
